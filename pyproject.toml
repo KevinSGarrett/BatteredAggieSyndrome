@@ -46,7 +46,7 @@ evaluation = [
   "shap==0.51.0",
 ]
 experimentation = [
-  "mlflow-skinny==3.15.1",
+  "mlflow-skinny==3.18.0",
   "optuna==4.9.0",
 ]
 # Unmounted source-time fixtures write real Parquet inputs.
